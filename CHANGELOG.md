@@ -1,3 +1,10 @@
+# [1.0.0-dev.4](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2025-10-12)
+
+
+### Bug Fixes
+
+* test ([#9](https://github.com/lluni/custom-revanced-patches/issues/9)) ([d41cc19](https://github.com/lluni/custom-revanced-patches/commit/d41cc19848c3edacf1fcf439ca14897a472ddb96))
+
 # [1.0.0-dev.3](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2025-10-12)
 
 
