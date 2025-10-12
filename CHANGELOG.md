@@ -1,3 +1,24 @@
+# [1.0.0-dev.3](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2025-10-12)
+
+
+### Bug Fixes
+
+* API dump ([#6](https://github.com/lluni/custom-revanced-patches/issues/6)) ([22b0d4b](https://github.com/lluni/custom-revanced-patches/commit/22b0d4bcc8f88662ac392685c70c942db1183616))
+
+# [1.0.0-dev.2](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2025-10-12)
+
+
+### Features
+
+* **Example App - Example patch:** Remove ([#4](https://github.com/lluni/custom-revanced-patches/issues/4)) ([8b0d98f](https://github.com/lluni/custom-revanced-patches/commit/8b0d98f9c04ffc45852f538fd300eba62b9e4d34))
+
+# 1.0.0-dev.1 (2025-10-12)
+
+
+### Features
+
+* **WarnWetter - Promo code unlock:** Update to latest version ([#2](https://github.com/lluni/custom-revanced-patches/issues/2)) ([a019cee](https://github.com/lluni/custom-revanced-patches/commit/a019cee61533e0af9313a5141d456d3f2a0b4db3))
+
 ## [1.0.4](https://github.com/ReVanced/revanced-patches-template/compare/v1.0.3...v1.0.4) (2024-11-05)
 
 ## [1.0.4-dev.2](https://github.com/ReVanced/revanced-patches-template/compare/v1.0.4-dev.1...v1.0.4-dev.2) (2024-11-05)
