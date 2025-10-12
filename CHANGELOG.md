@@ -1,3 +1,10 @@
+# 1.0.0-dev.1 (2025-10-12)
+
+
+### Features
+
+* **WarnWetter - Promo code unlock:** Update to latest version ([#2](https://github.com/lluni/custom-revanced-patches/issues/2)) ([a019cee](https://github.com/lluni/custom-revanced-patches/commit/a019cee61533e0af9313a5141d456d3f2a0b4db3))
+
 ## [1.0.4](https://github.com/ReVanced/revanced-patches-template/compare/v1.0.3...v1.0.4) (2024-11-05)
 
 ## [1.0.4-dev.2](https://github.com/ReVanced/revanced-patches-template/compare/v1.0.4-dev.1...v1.0.4-dev.2) (2024-11-05)
