@@ -1,3 +1,10 @@
+# [1.0.0-dev.2](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2025-10-12)
+
+
+### Features
+
+* **Example App - Example patch:** Remove ([#4](https://github.com/lluni/custom-revanced-patches/issues/4)) ([8b0d98f](https://github.com/lluni/custom-revanced-patches/commit/8b0d98f9c04ffc45852f538fd300eba62b9e4d34))
+
 # 1.0.0-dev.1 (2025-10-12)
 
 
