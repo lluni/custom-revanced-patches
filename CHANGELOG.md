@@ -1,3 +1,10 @@
+# [1.0.0-dev.3](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2025-10-12)
+
+
+### Bug Fixes
+
+* API dump ([#6](https://github.com/lluni/custom-revanced-patches/issues/6)) ([22b0d4b](https://github.com/lluni/custom-revanced-patches/commit/22b0d4bcc8f88662ac392685c70c942db1183616))
+
 # [1.0.0-dev.2](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2025-10-12)
 
 
