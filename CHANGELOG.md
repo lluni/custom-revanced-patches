@@ -1,3 +1,19 @@
+# 1.0.0 (2025-10-13)
+
+
+### Bug Fixes
+
+* API dump ([#6](https://github.com/lluni/custom-revanced-patches/issues/6)) ([22b0d4b](https://github.com/lluni/custom-revanced-patches/commit/22b0d4bcc8f88662ac392685c70c942db1183616))
+* test ([#10](https://github.com/lluni/custom-revanced-patches/issues/10)) ([7dfed59](https://github.com/lluni/custom-revanced-patches/commit/7dfed594816c7f1534b92aa14337db67bb73fec1))
+* test ([#9](https://github.com/lluni/custom-revanced-patches/issues/9)) ([d41cc19](https://github.com/lluni/custom-revanced-patches/commit/d41cc19848c3edacf1fcf439ca14897a472ddb96))
+* **WarnWetter - Promo code unlock:** Add compatibleWith setting ([#11](https://github.com/lluni/custom-revanced-patches/issues/11)) ([8336d2d](https://github.com/lluni/custom-revanced-patches/commit/8336d2d21799790c1908221fb9da5026c2feb6b3))
+
+
+### Features
+
+* **Example App - Example patch:** Remove ([#4](https://github.com/lluni/custom-revanced-patches/issues/4)) ([8b0d98f](https://github.com/lluni/custom-revanced-patches/commit/8b0d98f9c04ffc45852f538fd300eba62b9e4d34))
+* **WarnWetter - Promo code unlock:** Update to latest version ([#2](https://github.com/lluni/custom-revanced-patches/issues/2)) ([a019cee](https://github.com/lluni/custom-revanced-patches/commit/a019cee61533e0af9313a5141d456d3f2a0b4db3))
+
 # [1.0.0-dev.6](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2025-10-13)
 
 
