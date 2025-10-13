@@ -65,13 +65,6 @@
 
 Repository for custom ReVanced Patches.
 
-## ❓ About
-
-This is a template to create a new ReVanced Patches repository.  
-The repository can have multiple patches, and patches from other repositories can be used together.
-
-For an example repository, see [ReVanced Patches](https://github.com/revanced/revanced-patches).
-
 ## 🚀 Get started
 
 To start using this template, follow these steps:
