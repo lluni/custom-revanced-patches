@@ -1,3 +1,10 @@
+# [1.0.0-dev.6](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2025-10-13)
+
+
+### Bug Fixes
+
+* **WarnWetter - Promo code unlock:** Add compatibleWith setting ([#11](https://github.com/lluni/custom-revanced-patches/issues/11)) ([8336d2d](https://github.com/lluni/custom-revanced-patches/commit/8336d2d21799790c1908221fb9da5026c2feb6b3))
+
 # [1.0.0-dev.5](https://github.com/lluni/custom-revanced-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2025-10-13)
 
 
