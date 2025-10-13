@@ -11,6 +11,8 @@ val promoCodeUnlockPatch = bytecodePatch(
 ) {
     dependsOn(firebaseGetCertPatch)
 
+    compatibleWith("de.dwd.warnapp")
+
     execute {
         promoCodeUnlockFingerprint.method.addInstructions(
             0,
